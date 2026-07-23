@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<!-- /*타임리프 전용 문법 속성 쓰겠다*/ -->
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Getting Started: Serving Web Content</title>
+</head>
+<body>
+    <!-- /*
+    th:text="..." >> 해당 태그 안의 텍스트를 컨트롤러에서 넘겨받은 동적 데이터로 교체하여 렌더링
+    | ... | >> 리터럴 대체, 원래는 +로 연결해야 됨.
+    */ -->
+    <p th:text="|Hello, ${name}!|" />
+</body>
+</html>
